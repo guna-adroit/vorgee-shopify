@@ -308,6 +308,7 @@
         "slide_eWwEVM": {
           "type": "_slide",
           "name": "t:names.slide",
+          "disabled": true,
           "settings": {
             "media_type_1": "image",
             "image_1": "shopify://shop_images/NBCF_-_Swim_For_Breast_Cancer_-_Email_signature_-_Web_Banner_-_Adjusted.png",
