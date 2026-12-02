@@ -11,18 +11,6 @@
   "type": "header",
   "name": "Header",
   "sections": {
-    "announcement_bar_static_w8NqNx": {
-      "type": "announcement-bar-static",
-      "name": "Announcement Bar Static",
-      "settings": {
-        "announcement_text": "CHRISTMAS DELIVERY CUT-OFF DATES *CLICK HERE*",
-        "menu_links": "main-menu",
-        "color_scheme": "",
-        "background_color": "#f4f4f4",
-        "text_color": "#000000",
-        "link_color": "#000000"
-      }
-    },
     "announcement_bar_static_E8M4Ej": {
       "type": "announcement-bar-static",
       "name": "Announcement Bar Static",
@@ -180,7 +168,6 @@
     }
   },
   "order": [
-    "announcement_bar_static_w8NqNx",
     "announcement_bar_static_E8M4Ej",
     "header_section",
     "top_bar_icon_text_474R7D",
