@@ -2261,5 +2261,22 @@
         "default": "equal-width-buttons"
       }
     ]
+  },
+    {
+    "name": "Cart closure notice",
+    "settings": [
+      {
+        "type": "checkbox",
+        "id": "show_cart_closure_notice",
+        "label": "Show closure notice",
+        "default": false
+      },
+      {
+        "type": "richtext",
+        "id": "cart_closure_notice",
+        "label": "Closure message",
+        "default": "<p><strong>Christmas closure notice</strong> | Orders placed after 11am AEST on 22 December 2026 will be dispatched from 4 January 2027.</p>"
+      }
+    ]
   }
 ]
