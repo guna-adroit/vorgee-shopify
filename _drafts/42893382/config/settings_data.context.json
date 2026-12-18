@@ -9,5 +9,37 @@
  */
 {
   "context": {},
-  "current": {}
+  "current": {
+    "show_cart_closure_notice": true,
+    "cart_closure_notice": "<p>Holiday Closure Notice | Orders placed after 11am (AEST) 22.12.26 will be dispatched from 04.01.27</p>",
+    "color_schemes": {
+      "scheme-1": {
+        "settings": {}
+      },
+      "scheme-2": {
+        "settings": {}
+      },
+      "scheme-3": {
+        "settings": {}
+      },
+      "scheme-4": {
+        "settings": {}
+      },
+      "scheme-5": {
+        "settings": {}
+      },
+      "scheme-6": {
+        "settings": {}
+      },
+      "scheme-58084d4c-a86e-4d0a-855e-a0966e5043f7": {
+        "settings": {}
+      },
+      "scheme-748d7d80-ed4b-4548-989d-429dd2a49364": {
+        "settings": {}
+      },
+      "scheme-e1364156-917c-4979-a298-182fc4810c34": {
+        "settings": {}
+      }
+    }
+  }
 }
