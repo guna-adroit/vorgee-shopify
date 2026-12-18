@@ -81,7 +81,14 @@
     </div>
   </div>
 </div>
-
+{% if settings.show_cart_closure_notice and settings.cart_closure_notice != blank %}
+  <div
+    class="cart-closure-notice"
+    style="padding: 12px; margin-bottom: 12px; background: #f2f5f7; color: #172b3a; border-radius: 4px; font-size: 14px;"
+  >
+    {{ settings.cart_closure_notice }}
+  </div>
+{% endif %}
 <div class="cart__ctas">
   <button
     type="submit"
